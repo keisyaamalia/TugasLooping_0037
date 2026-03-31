@@ -50,6 +50,15 @@ void proses() {
             else
                 keterangan = "Bukan Bilangan Prima";
             break;
+            
+        case 2:
+            input();
+            hasil = cekFibonacci(n);
+            if (hasil)
+                keterangan = "Bilangan Fibonacci";
+            else
+                keterangan = "Bukan Bilangan Fibonacci";
+            break;
     }
 }
 int main() {
