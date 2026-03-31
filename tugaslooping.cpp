@@ -42,7 +42,14 @@ void input() {
 }
 void proses() {
     switch (pilihan) {
-        
+        case 1:
+            input();
+            hasil = cekPrima(n);
+            if (hasil)
+                keterangan = "Bilangan Prima";
+            else
+                keterangan = "Bukan Bilangan Prima";
+            break;
     }
 }
 int main() {
