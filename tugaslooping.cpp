@@ -36,6 +36,10 @@ void tampilMenu() {
     cout << "Pilih menu: ";
     cin >> pilihan;
 }
+void input() {
+    cout << "Masukkan angka: ";
+    cin >> n;
+}
 int main() {
     return 0;
 }
