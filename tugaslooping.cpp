@@ -40,6 +40,11 @@ void input() {
     cout << "Masukkan angka: ";
     cin >> n;
 }
+void proses() {
+    switch (pilihan) {
+        
+    }
+}
 int main() {
     return 0;
 }
