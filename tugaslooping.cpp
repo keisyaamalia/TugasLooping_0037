@@ -59,6 +59,13 @@ void proses() {
             else
                 keterangan = "Bukan Bilangan Fibonacci";
             break;
+            
+        case 0:
+            keterangan = "Keluar dari program";
+            break;
+
+        default:
+            keterangan = "Pilihan tidak valid";
     }
 }
 int main() {
