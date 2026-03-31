@@ -79,5 +79,13 @@ void output() {
     cout << "------------------------" << endl;
 }
 int main() {
+    while (true) {
+        tampilMenu();
+        proses();
+        output();
+
+        if (pilihan == 0)
+            break;
+    }
     return 0;
 }
