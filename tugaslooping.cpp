@@ -28,6 +28,9 @@ bool cekFibonacci(int x) {
     }
     return false;
 }
+void tampilMenu() {
+    
+}
 int main() {
     return 0;
 }
