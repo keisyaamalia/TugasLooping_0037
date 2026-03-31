@@ -68,6 +68,10 @@ void proses() {
             keterangan = "Pilihan tidak valid";
     }
 }
+void output() {
+    cout << "\n=== HASIL ===" << endl;
+
+}
 int main() {
     return 0;
 }
