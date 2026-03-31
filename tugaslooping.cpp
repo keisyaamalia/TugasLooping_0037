@@ -71,6 +71,12 @@ void proses() {
 void output() {
     cout << "\n=== HASIL ===" << endl;
 
+    if (pilihan == 1 || pilihan == 2)
+        cout << n << " -> " << keterangan << endl;
+    else
+        cout << keterangan << endl;
+
+    cout << "------------------------" << endl;
 }
 int main() {
     return 0;
