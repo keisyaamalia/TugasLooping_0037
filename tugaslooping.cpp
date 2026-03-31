@@ -16,6 +16,9 @@ bool cekPrima(int x) {
     }
     return true;
 }
+bool cekFibonacci(int x) {
+    return false;
+}
 int main() {
     return 0;
 }
